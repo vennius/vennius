@@ -5,7 +5,7 @@
 │                                              │
 │                                              │
 │    vennius                                   │
-│    > contact informations below              │
+│    > contacts information below              │
 │                                              │
 │    vennius - stevennius chandra              │
 │    https://stvns.my.id                       │
