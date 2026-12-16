@@ -17,3 +17,19 @@
 </pre>
 
 </div>
+
+<!-- WAKATIME:START -->
+<div align="center">
+
+<pre>
+╭─ coding activity ────────────────────────────╮
+│                                              │
+│  top programming languages · last 6 months   │
+│                                              │
+│       waiting for first WakaTime sync…       │
+│                                              │
+╰──────────────────────────────────────────────╯
+</pre>
+
+</div>
+<!-- WAKATIME:END -->
