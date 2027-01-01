@@ -26,11 +26,11 @@
 │                                              │
 │  top programming languages · last 6 months   │
 │                                              │
-│ Other            12h 52m    █████░░░░  50.6% │
-│ Python           8h 10m     ███░░░░░░  32.2% │
-│ Lua              1h 14m     ░░░░░░░░░   4.9% │
-│ Markdown         1h 08m     ░░░░░░░░░   4.4% │
-│ TypeScript       37m        ░░░░░░░░░   2.5% │
+│ Other            12h 52m    ████░░░░░  49.8% │
+│ Python           8h 10m     ███░░░░░░  31.6% │
+│ Lua              1h 17m     ░░░░░░░░░   5.0% │
+│ Markdown         1h 09m     ░░░░░░░░░   4.5% │
+│ TypeScript       37m        ░░░░░░░░░   2.4% │
 │                                              │
 ╰──────────────────────────────────────────────╯
 </pre>
